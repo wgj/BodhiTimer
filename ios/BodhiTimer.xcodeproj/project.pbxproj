@@ -1,0 +1,738 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0482CCB0676E604A13DCDC7C /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7FC3B3C578E9E0400A3ADE8 /* PreferencesView.swift */; };
+		1BAA61B123BF42AAF29449AD /* gong.caf in Resources */ = {isa = PBXBuildFile; fileRef = C530D4CAE4E1F6FB3D67AAA0 /* gong.caf */; };
+		1C295E6D359E01712C35DF01 /* BodhiTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86CD51431BDC9D12BE558AA /* BodhiTimerApp.swift */; };
+		1D2881AC2251CFE9E9936261 /* SpeechParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AB7CEC60EDCAA03F0EF23B8 /* SpeechParserTests.swift */; };
+		223ED630097C507236876570 /* bowl.caf in Resources */ = {isa = PBXBuildFile; fileRef = 81825542BBA6C9E176D206DB /* bowl.caf */; };
+		254BA85CF9EB4DA86C8B0EE7 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1B07DDC4F0984244E8B54B /* AboutView.swift */; };
+		25B3108226E5FBC9B169579C /* bowl_low_full.caf in Resources */ = {isa = PBXBuildFile; fileRef = FAB6B315967A8BAC7ABFB795 /* bowl_low_full.caf */; };
+		28C0E1CAE81D11DE014C0066 /* AssetCredits.md in Resources */ = {isa = PBXBuildFile; fileRef = 2222314327532207302A04E0 /* AssetCredits.md */; };
+		29DB45D72FF25C31A10F168F /* TimerEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626B7DBA836A1C1370CAA316 /* TimerEngineTests.swift */; };
+		32C30FAF8203829190F2C9BF /* AppModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B26C3D8FB2F1AAEB2EFC340 /* AppModels.swift */; };
+		33517397EB34611617B84351 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3149ED88C11CF57A5113AF4B /* Assets.xcassets */; };
+		33CC710DAD49D948340B269C /* SpeechInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22B1CF63F8748ACE2C4252F /* SpeechInputView.swift */; };
+		353B21077B9E750B6EC9BE84 /* TimerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B489D3C266179CFB013D0BB /* TimerScreen.swift */; };
+		3698B5D0218D0869A7355AC7 /* bell_1.caf in Resources */ = {isa = PBXBuildFile; fileRef = AB63826C7F6C5589C117FF5C /* bell_1.caf */; };
+		36EE198BFDCEB8E2DD04C1E1 /* TimerLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65D8DD64BFB00CFC1CF77121 /* TimerLifecycleTests.swift */; };
+		3DD6030FD0F0332034E34411 /* TimePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269010E41F8FC80ABE3FDD2F /* TimePickerView.swift */; };
+		449902A4A9518EF241F622F4 /* CustomAudioImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8C377DD5ADBABFF098E07B /* CustomAudioImport.swift */; };
+		5860AFA4378F769E1B530245 /* AdvancedTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F15D72556C03C3F006B58B /* AdvancedTimerView.swift */; };
+		5965C17A7E2BF64BE21D8AFA /* AssetProvenance.json in Resources */ = {isa = PBXBuildFile; fileRef = F73254DF3D9D39A738CB1013 /* AssetProvenance.json */; };
+		5C75C1B1C9E065FF081E85E6 /* TimerNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE4AF775CDFE0E63965EC89 /* TimerNotifications.swift */; };
+		60143DCFC7FD092D4379A784 /* bowl_low.caf in Resources */ = {isa = PBXBuildFile; fileRef = B01B2B5DAC83ED4BBA1675F9 /* bowl_low.caf */; };
+		6433D6BFD626B97982693217 /* SourceSansPro-OFL-1.1.txt in Resources */ = {isa = PBXBuildFile; fileRef = 519C45464669A94EA8661ECC /* SourceSansPro-OFL-1.1.txt */; };
+		6A80154EAF383F7AE45D0896 /* bell4.caf in Resources */ = {isa = PBXBuildFile; fileRef = B7809A23399049C253C0788D /* bell4.caf */; };
+		6F6D2009B2378DC6C34E4191 /* gong1.caf in Resources */ = {isa = PBXBuildFile; fileRef = F20775DCD32EEEDA9C145296 /* gong1.caf */; };
+		74BA272F509C8776919E2DE5 /* bell1.caf in Resources */ = {isa = PBXBuildFile; fileRef = CD5F7830DAF2332F119DF715 /* bell1.caf */; };
+		7E00F795702E2640C94C6939 /* sourcesanspro_light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BBCCDB4A37F4B8A4054B5E61 /* sourcesanspro_light.ttf */; };
+		834568BB280069E352139016 /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B65FDE46D049753AB6C24DC9 /* TimerEngine.swift */; };
+		89790E6E6A7CB099681740E3 /* sourcesanspro_regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4DCB56DA0D285C693692C56D /* sourcesanspro_regular.ttf */; };
+		9A235D9418155A54B9DD08F7 /* BodhiTimerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34297BFA1523B91FAF6408F /* BodhiTimerUITests.swift */; };
+		A77E9BFDF50153C724371846 /* bell.caf in Resources */ = {isa = PBXBuildFile; fileRef = 3D5AFCB4AD93620E019F6A47 /* bell.caf */; };
+		B14318ACF9078D1856014355 /* bowl2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 5051B31F833BD787EF323BEF /* bowl2.caf */; };
+		B67E2CAFF7598F06657FBEB2 /* SpeechInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1FA2E50CEBD4E004B03344 /* SpeechInput.swift */; };
+		B83B6C968B36E79C439302D2 /* bell3.caf in Resources */ = {isa = PBXBuildFile; fileRef = CD7E2EE777429A885CA2F40D /* bell3.caf */; };
+		BC3F81D31FF6B25682300689 /* birds.caf in Resources */ = {isa = PBXBuildFile; fileRef = 306B9429281E9821C6165E26 /* birds.caf */; };
+		BF034EE7DCFE83F66A0B197E /* TimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B60E8716E395906989C26EE6 /* TimerStore.swift */; };
+		BF5D64A947DA27F20288EB7C /* bowl1_full.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0594D120DAE0E0843D9C649E /* bowl1_full.caf */; };
+		BFF0275173410E84EF14362E /* PrivacyPolicy.md in Resources */ = {isa = PBXBuildFile; fileRef = D6AB99221D58EBF495928C78 /* PrivacyPolicy.md */; };
+		C3DC1189EB8C04F7AF784761 /* bell2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0C550D26C374CA743B2F0D28 /* bell2.caf */; };
+		DF8B5CA8C6763A1B69B2B8C7 /* CC-BY-SA-3.0.txt in Resources */ = {isa = PBXBuildFile; fileRef = 3BC2B97B6428999DFEABF8B2 /* CC-BY-SA-3.0.txt */; };
+		E16C9BD817B4B067982710E2 /* BodhiTimer-GPL-3.0.txt in Resources */ = {isa = PBXBuildFile; fileRef = EE46F7E952DCE2F44D74EC7D /* BodhiTimer-GPL-3.0.txt */; };
+		ECFF6E7F695D7EDE9B84489B /* bell_2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 6334F656E6F2D72BF533D2A0 /* bell_2.caf */; };
+		F320BDD89C72A8A9F88DF974 /* TimerAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD7BD39B094BB21C418DF268 /* TimerAudio.swift */; };
+		F6BA50611825B914E068E8DA /* bowl1.caf in Resources */ = {isa = PBXBuildFile; fileRef = C7935C7271C64C88FF09E86F /* bowl1.caf */; };
+		FBEA3C30CECBFEAEAAC221E3 /* BodhiStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00BDF77CA41EDC635F65984 /* BodhiStyle.swift */; };
+		FEB9C93EE1F202217320A380 /* gong2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 149740CE055157A631DC5368 /* gong2.caf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		010B7C9C6DBB2A4BAA2882EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88C4FE589D64F653F429D1EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C592A3B6C4B657EF3505312B;
+			remoteInfo = BodhiTimer;
+		};
+		525E424089EE9F1655E18E73 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88C4FE589D64F653F429D1EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C592A3B6C4B657EF3505312B;
+			remoteInfo = BodhiTimer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0594D120DAE0E0843D9C649E /* bowl1_full.caf */ = {isa = PBXFileReference; path = bowl1_full.caf; sourceTree = "<group>"; };
+		08F15D72556C03C3F006B58B /* AdvancedTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedTimerView.swift; sourceTree = "<group>"; };
+		0C550D26C374CA743B2F0D28 /* bell2.caf */ = {isa = PBXFileReference; path = bell2.caf; sourceTree = "<group>"; };
+		0DE4AF775CDFE0E63965EC89 /* TimerNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerNotifications.swift; sourceTree = "<group>"; };
+		149740CE055157A631DC5368 /* gong2.caf */ = {isa = PBXFileReference; path = gong2.caf; sourceTree = "<group>"; };
+		1AB7CEC60EDCAA03F0EF23B8 /* SpeechParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechParserTests.swift; sourceTree = "<group>"; };
+		2222314327532207302A04E0 /* AssetCredits.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AssetCredits.md; sourceTree = "<group>"; };
+		269010E41F8FC80ABE3FDD2F /* TimePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimePickerView.swift; sourceTree = "<group>"; };
+		306B9429281E9821C6165E26 /* birds.caf */ = {isa = PBXFileReference; path = birds.caf; sourceTree = "<group>"; };
+		3149ED88C11CF57A5113AF4B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3BC2B97B6428999DFEABF8B2 /* CC-BY-SA-3.0.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "CC-BY-SA-3.0.txt"; sourceTree = "<group>"; };
+		3D5AFCB4AD93620E019F6A47 /* bell.caf */ = {isa = PBXFileReference; path = bell.caf; sourceTree = "<group>"; };
+		4B26C3D8FB2F1AAEB2EFC340 /* AppModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModels.swift; sourceTree = "<group>"; };
+		4B489D3C266179CFB013D0BB /* TimerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerScreen.swift; sourceTree = "<group>"; };
+		4DCB56DA0D285C693692C56D /* sourcesanspro_regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = sourcesanspro_regular.ttf; sourceTree = "<group>"; };
+		5051B31F833BD787EF323BEF /* bowl2.caf */ = {isa = PBXFileReference; path = bowl2.caf; sourceTree = "<group>"; };
+		519C45464669A94EA8661ECC /* SourceSansPro-OFL-1.1.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "SourceSansPro-OFL-1.1.txt"; sourceTree = "<group>"; };
+		5F1B07DDC4F0984244E8B54B /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		626B7DBA836A1C1370CAA316 /* TimerEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngineTests.swift; sourceTree = "<group>"; };
+		6334F656E6F2D72BF533D2A0 /* bell_2.caf */ = {isa = PBXFileReference; path = bell_2.caf; sourceTree = "<group>"; };
+		65D8DD64BFB00CFC1CF77121 /* TimerLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerLifecycleTests.swift; sourceTree = "<group>"; };
+		66A9A7103B97AF13F62A31C9 /* BodhiTimer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BodhiTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81825542BBA6C9E176D206DB /* bowl.caf */ = {isa = PBXFileReference; path = bowl.caf; sourceTree = "<group>"; };
+		A936C9B2E4F426FE8DFFDBAE /* BodhiTimerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BodhiTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB63826C7F6C5589C117FF5C /* bell_1.caf */ = {isa = PBXFileReference; path = bell_1.caf; sourceTree = "<group>"; };
+		AC1FA2E50CEBD4E004B03344 /* SpeechInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechInput.swift; sourceTree = "<group>"; };
+		AC8C377DD5ADBABFF098E07B /* CustomAudioImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomAudioImport.swift; sourceTree = "<group>"; };
+		AD7BD39B094BB21C418DF268 /* TimerAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerAudio.swift; sourceTree = "<group>"; };
+		B01B2B5DAC83ED4BBA1675F9 /* bowl_low.caf */ = {isa = PBXFileReference; path = bowl_low.caf; sourceTree = "<group>"; };
+		B22B1CF63F8748ACE2C4252F /* SpeechInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechInputView.swift; sourceTree = "<group>"; };
+		B60E8716E395906989C26EE6 /* TimerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerStore.swift; sourceTree = "<group>"; };
+		B65FDE46D049753AB6C24DC9 /* TimerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngine.swift; sourceTree = "<group>"; };
+		B7809A23399049C253C0788D /* bell4.caf */ = {isa = PBXFileReference; path = bell4.caf; sourceTree = "<group>"; };
+		BBCCDB4A37F4B8A4054B5E61 /* sourcesanspro_light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = sourcesanspro_light.ttf; sourceTree = "<group>"; };
+		BE3C9609AC5746DC96CF87BE /* BodhiTimerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BodhiTimerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00BDF77CA41EDC635F65984 /* BodhiStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodhiStyle.swift; sourceTree = "<group>"; };
+		C530D4CAE4E1F6FB3D67AAA0 /* gong.caf */ = {isa = PBXFileReference; path = gong.caf; sourceTree = "<group>"; };
+		C7935C7271C64C88FF09E86F /* bowl1.caf */ = {isa = PBXFileReference; path = bowl1.caf; sourceTree = "<group>"; };
+		CD5F7830DAF2332F119DF715 /* bell1.caf */ = {isa = PBXFileReference; path = bell1.caf; sourceTree = "<group>"; };
+		CD7E2EE777429A885CA2F40D /* bell3.caf */ = {isa = PBXFileReference; path = bell3.caf; sourceTree = "<group>"; };
+		D34297BFA1523B91FAF6408F /* BodhiTimerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodhiTimerUITests.swift; sourceTree = "<group>"; };
+		D6AB99221D58EBF495928C78 /* PrivacyPolicy.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PrivacyPolicy.md; sourceTree = "<group>"; };
+		D86CD51431BDC9D12BE558AA /* BodhiTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodhiTimerApp.swift; sourceTree = "<group>"; };
+		EC23035A3E78DF70114FB85A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EE46F7E952DCE2F44D74EC7D /* BodhiTimer-GPL-3.0.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "BodhiTimer-GPL-3.0.txt"; sourceTree = "<group>"; };
+		F20775DCD32EEEDA9C145296 /* gong1.caf */ = {isa = PBXFileReference; path = gong1.caf; sourceTree = "<group>"; };
+		F73254DF3D9D39A738CB1013 /* AssetProvenance.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = AssetProvenance.json; sourceTree = "<group>"; };
+		F7FC3B3C578E9E0400A3ADE8 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		FAB6B315967A8BAC7ABFB795 /* bowl_low_full.caf */ = {isa = PBXFileReference; path = bowl_low_full.caf; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09E89ED33C720469F9134296 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2222314327532207302A04E0 /* AssetCredits.md */,
+				F73254DF3D9D39A738CB1013 /* AssetProvenance.json */,
+				3149ED88C11CF57A5113AF4B /* Assets.xcassets */,
+				D6AB99221D58EBF495928C78 /* PrivacyPolicy.md */,
+				EE9E0FD67490ADAC232124E9 /* Fonts */,
+				BE48E0217ADCED2B3BD6B12F /* Licenses */,
+				467C4A0DBC2EBE5C6D9708AF /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		0DED9E0F38C7154938295EE6 /* BodhiTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				1AB7CEC60EDCAA03F0EF23B8 /* SpeechParserTests.swift */,
+				626B7DBA836A1C1370CAA316 /* TimerEngineTests.swift */,
+				65D8DD64BFB00CFC1CF77121 /* TimerLifecycleTests.swift */,
+			);
+			path = BodhiTimerTests;
+			sourceTree = "<group>";
+		};
+		426870C8F21323F0D082CC87 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5F1B07DDC4F0984244E8B54B /* AboutView.swift */,
+				08F15D72556C03C3F006B58B /* AdvancedTimerView.swift */,
+				C00BDF77CA41EDC635F65984 /* BodhiStyle.swift */,
+				F7FC3B3C578E9E0400A3ADE8 /* PreferencesView.swift */,
+				B22B1CF63F8748ACE2C4252F /* SpeechInputView.swift */,
+				269010E41F8FC80ABE3FDD2F /* TimePickerView.swift */,
+				4B489D3C266179CFB013D0BB /* TimerScreen.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		44D2F2AA21467EA30A5E7625 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4B26C3D8FB2F1AAEB2EFC340 /* AppModels.swift */,
+				B65FDE46D049753AB6C24DC9 /* TimerEngine.swift */,
+				B60E8716E395906989C26EE6 /* TimerStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		467C4A0DBC2EBE5C6D9708AF /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				AB63826C7F6C5589C117FF5C /* bell_1.caf */,
+				6334F656E6F2D72BF533D2A0 /* bell_2.caf */,
+				3D5AFCB4AD93620E019F6A47 /* bell.caf */,
+				CD5F7830DAF2332F119DF715 /* bell1.caf */,
+				0C550D26C374CA743B2F0D28 /* bell2.caf */,
+				CD7E2EE777429A885CA2F40D /* bell3.caf */,
+				B7809A23399049C253C0788D /* bell4.caf */,
+				306B9429281E9821C6165E26 /* birds.caf */,
+				FAB6B315967A8BAC7ABFB795 /* bowl_low_full.caf */,
+				B01B2B5DAC83ED4BBA1675F9 /* bowl_low.caf */,
+				81825542BBA6C9E176D206DB /* bowl.caf */,
+				0594D120DAE0E0843D9C649E /* bowl1_full.caf */,
+				C7935C7271C64C88FF09E86F /* bowl1.caf */,
+				5051B31F833BD787EF323BEF /* bowl2.caf */,
+				C530D4CAE4E1F6FB3D67AAA0 /* gong.caf */,
+				F20775DCD32EEEDA9C145296 /* gong1.caf */,
+				149740CE055157A631DC5368 /* gong2.caf */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		6148BE28430AF29922797AAC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AC8C377DD5ADBABFF098E07B /* CustomAudioImport.swift */,
+				AC1FA2E50CEBD4E004B03344 /* SpeechInput.swift */,
+				AD7BD39B094BB21C418DF268 /* TimerAudio.swift */,
+				0DE4AF775CDFE0E63965EC89 /* TimerNotifications.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6E3486791E90A0A5C224097C /* BodhiTimer */ = {
+			isa = PBXGroup;
+			children = (
+				D86CD51431BDC9D12BE558AA /* BodhiTimerApp.swift */,
+				EC23035A3E78DF70114FB85A /* Info.plist */,
+				44D2F2AA21467EA30A5E7625 /* Models */,
+				09E89ED33C720469F9134296 /* Resources */,
+				6148BE28430AF29922797AAC /* Services */,
+				426870C8F21323F0D082CC87 /* Views */,
+			);
+			path = BodhiTimer;
+			sourceTree = "<group>";
+		};
+		7898F241E3B2448CB7091B86 = {
+			isa = PBXGroup;
+			children = (
+				6E3486791E90A0A5C224097C /* BodhiTimer */,
+				0DED9E0F38C7154938295EE6 /* BodhiTimerTests */,
+				F1168F243BF1DE6931BF009E /* BodhiTimerUITests */,
+				DA95FC39C642BDF92E7B3D35 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BE48E0217ADCED2B3BD6B12F /* Licenses */ = {
+			isa = PBXGroup;
+			children = (
+				EE46F7E952DCE2F44D74EC7D /* BodhiTimer-GPL-3.0.txt */,
+				3BC2B97B6428999DFEABF8B2 /* CC-BY-SA-3.0.txt */,
+				519C45464669A94EA8661ECC /* SourceSansPro-OFL-1.1.txt */,
+			);
+			path = Licenses;
+			sourceTree = "<group>";
+		};
+		DA95FC39C642BDF92E7B3D35 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				66A9A7103B97AF13F62A31C9 /* BodhiTimer.app */,
+				A936C9B2E4F426FE8DFFDBAE /* BodhiTimerTests.xctest */,
+				BE3C9609AC5746DC96CF87BE /* BodhiTimerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE9E0FD67490ADAC232124E9 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				BBCCDB4A37F4B8A4054B5E61 /* sourcesanspro_light.ttf */,
+				4DCB56DA0D285C693692C56D /* sourcesanspro_regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		F1168F243BF1DE6931BF009E /* BodhiTimerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D34297BFA1523B91FAF6408F /* BodhiTimerUITests.swift */,
+			);
+			path = BodhiTimerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6704B327A6FB193FF97FFBD1 /* BodhiTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F9B1A5236188B64956DB7C2 /* Build configuration list for PBXNativeTarget "BodhiTimerTests" */;
+			buildPhases = (
+				71CBDC1F42290959CDB3A374 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				49150D4C33F2991604234E76 /* PBXTargetDependency */,
+			);
+			name = BodhiTimerTests;
+			packageProductDependencies = (
+			);
+			productName = BodhiTimerTests;
+			productReference = A936C9B2E4F426FE8DFFDBAE /* BodhiTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C592A3B6C4B657EF3505312B /* BodhiTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5D2FAAA078D20E7E24ADA6F /* Build configuration list for PBXNativeTarget "BodhiTimer" */;
+			buildPhases = (
+				221E4BF3A67922669B861630 /* Sources */,
+				C0A8C7A5267EED668CB8743E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BodhiTimer;
+			packageProductDependencies = (
+			);
+			productName = BodhiTimer;
+			productReference = 66A9A7103B97AF13F62A31C9 /* BodhiTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D14F30E296BCB644D23C47C9 /* BodhiTimerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A64235F791A64F8A5BE728B6 /* Build configuration list for PBXNativeTarget "BodhiTimerUITests" */;
+			buildPhases = (
+				13C4F254017299F40D2A958F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3708C564D5B5EABB7E5A57BF /* PBXTargetDependency */,
+			);
+			name = BodhiTimerUITests;
+			packageProductDependencies = (
+			);
+			productName = BodhiTimerUITests;
+			productReference = BE3C9609AC5746DC96CF87BE /* BodhiTimerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88C4FE589D64F653F429D1EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					6704B327A6FB193FF97FFBD1 = {
+						ProvisioningStyle = Automatic;
+					};
+					C592A3B6C4B657EF3505312B = {
+						DevelopmentTeam = 67V88L98W6;
+						ProvisioningStyle = Automatic;
+					};
+					D14F30E296BCB644D23C47C9 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = C592A3B6C4B657EF3505312B;
+					};
+				};
+			};
+			buildConfigurationList = 2CA65ECFA22520F6F3C2EC71 /* Build configuration list for PBXProject "BodhiTimer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7898F241E3B2448CB7091B86;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DA95FC39C642BDF92E7B3D35 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C592A3B6C4B657EF3505312B /* BodhiTimer */,
+				6704B327A6FB193FF97FFBD1 /* BodhiTimerTests */,
+				D14F30E296BCB644D23C47C9 /* BodhiTimerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C0A8C7A5267EED668CB8743E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28C0E1CAE81D11DE014C0066 /* AssetCredits.md in Resources */,
+				5965C17A7E2BF64BE21D8AFA /* AssetProvenance.json in Resources */,
+				33517397EB34611617B84351 /* Assets.xcassets in Resources */,
+				E16C9BD817B4B067982710E2 /* BodhiTimer-GPL-3.0.txt in Resources */,
+				DF8B5CA8C6763A1B69B2B8C7 /* CC-BY-SA-3.0.txt in Resources */,
+				BFF0275173410E84EF14362E /* PrivacyPolicy.md in Resources */,
+				6433D6BFD626B97982693217 /* SourceSansPro-OFL-1.1.txt in Resources */,
+				A77E9BFDF50153C724371846 /* bell.caf in Resources */,
+				74BA272F509C8776919E2DE5 /* bell1.caf in Resources */,
+				C3DC1189EB8C04F7AF784761 /* bell2.caf in Resources */,
+				B83B6C968B36E79C439302D2 /* bell3.caf in Resources */,
+				6A80154EAF383F7AE45D0896 /* bell4.caf in Resources */,
+				3698B5D0218D0869A7355AC7 /* bell_1.caf in Resources */,
+				ECFF6E7F695D7EDE9B84489B /* bell_2.caf in Resources */,
+				BC3F81D31FF6B25682300689 /* birds.caf in Resources */,
+				223ED630097C507236876570 /* bowl.caf in Resources */,
+				F6BA50611825B914E068E8DA /* bowl1.caf in Resources */,
+				BF5D64A947DA27F20288EB7C /* bowl1_full.caf in Resources */,
+				B14318ACF9078D1856014355 /* bowl2.caf in Resources */,
+				60143DCFC7FD092D4379A784 /* bowl_low.caf in Resources */,
+				25B3108226E5FBC9B169579C /* bowl_low_full.caf in Resources */,
+				1BAA61B123BF42AAF29449AD /* gong.caf in Resources */,
+				6F6D2009B2378DC6C34E4191 /* gong1.caf in Resources */,
+				FEB9C93EE1F202217320A380 /* gong2.caf in Resources */,
+				7E00F795702E2640C94C6939 /* sourcesanspro_light.ttf in Resources */,
+				89790E6E6A7CB099681740E3 /* sourcesanspro_regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13C4F254017299F40D2A958F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A235D9418155A54B9DD08F7 /* BodhiTimerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		221E4BF3A67922669B861630 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				254BA85CF9EB4DA86C8B0EE7 /* AboutView.swift in Sources */,
+				5860AFA4378F769E1B530245 /* AdvancedTimerView.swift in Sources */,
+				32C30FAF8203829190F2C9BF /* AppModels.swift in Sources */,
+				FBEA3C30CECBFEAEAAC221E3 /* BodhiStyle.swift in Sources */,
+				1C295E6D359E01712C35DF01 /* BodhiTimerApp.swift in Sources */,
+				449902A4A9518EF241F622F4 /* CustomAudioImport.swift in Sources */,
+				0482CCB0676E604A13DCDC7C /* PreferencesView.swift in Sources */,
+				B67E2CAFF7598F06657FBEB2 /* SpeechInput.swift in Sources */,
+				33CC710DAD49D948340B269C /* SpeechInputView.swift in Sources */,
+				3DD6030FD0F0332034E34411 /* TimePickerView.swift in Sources */,
+				F320BDD89C72A8A9F88DF974 /* TimerAudio.swift in Sources */,
+				834568BB280069E352139016 /* TimerEngine.swift in Sources */,
+				5C75C1B1C9E065FF081E85E6 /* TimerNotifications.swift in Sources */,
+				353B21077B9E750B6EC9BE84 /* TimerScreen.swift in Sources */,
+				BF034EE7DCFE83F66A0B197E /* TimerStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71CBDC1F42290959CDB3A374 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D2881AC2251CFE9E9936261 /* SpeechParserTests.swift in Sources */,
+				29DB45D72FF25C31A10F168F /* TimerEngineTests.swift in Sources */,
+				36EE198BFDCEB8E2DD04C1E1 /* TimerLifecycleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3708C564D5B5EABB7E5A57BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C592A3B6C4B657EF3505312B /* BodhiTimer */;
+			targetProxy = 010B7C9C6DBB2A4BAA2882EC /* PBXContainerItemProxy */;
+		};
+		49150D4C33F2991604234E76 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C592A3B6C4B657EF3505312B /* BodhiTimer */;
+			targetProxy = 525E424089EE9F1655E18E73 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4D7FB63AB415BA938198DE76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67V88L98W6;
+				INFOPLIST_FILE = BodhiTimer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bodhi Timer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.bodhitimer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6F92C82E97A08E3F5F3919DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.bodhitimer.BodhiTimerUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BodhiTimer;
+			};
+			name = Release;
+		};
+		714F99E3C2D83C45D50BC444 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8497C0F84162AE610ABC9BC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.bodhitimer.BodhiTimerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BodhiTimer.app/BodhiTimer";
+			};
+			name = Release;
+		};
+		DBE04856B8E9ABDD2D5F56DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67V88L98W6;
+				INFOPLIST_FILE = BodhiTimer/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bodhi Timer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.wgj.bodhitimer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E45769ED6C0B2623BD93362D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.bodhitimer.BodhiTimerUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BodhiTimer;
+			};
+			name = Debug;
+		};
+		F0445771D5F1336168B922E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F663DEF09BB0642B7CF5E862 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.bodhitimer.BodhiTimerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BodhiTimer.app/BodhiTimer";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CA65ECFA22520F6F3C2EC71 /* Build configuration list for PBXProject "BodhiTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0445771D5F1336168B922E7 /* Debug */,
+				714F99E3C2D83C45D50BC444 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2F9B1A5236188B64956DB7C2 /* Build configuration list for PBXNativeTarget "BodhiTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F663DEF09BB0642B7CF5E862 /* Debug */,
+				8497C0F84162AE610ABC9BC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A64235F791A64F8A5BE728B6 /* Build configuration list for PBXNativeTarget "BodhiTimerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E45769ED6C0B2623BD93362D /* Debug */,
+				6F92C82E97A08E3F5F3919DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F5D2FAAA078D20E7E24ADA6F /* Build configuration list for PBXNativeTarget "BodhiTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D7FB63AB415BA938198DE76 /* Debug */,
+				DBE04856B8E9ABDD2D5F56DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 88C4FE589D64F653F429D1EA /* Project object */;
+}

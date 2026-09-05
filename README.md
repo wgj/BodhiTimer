@@ -1,3 +1,11 @@
+# Bodhi Timer for iPhone
+
+The independent iPhone port is in [`ios/`](ios/). It requires iOS 26 or later. See the [iPhone README](ios/README.md), [privacy policy](ios/PRIVACY.md), and [support page](ios/docs/app-store/support.md).
+
+The original Android source and editable artwork are retained below and in the rest of this repository.
+
+---
+
 # About
 Bodhi Timer is an elegant, minimalist countdown timer.
 It is designed mainly for use as a meditation timer but can easily be used for any similar purpose.
