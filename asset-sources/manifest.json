@@ -1,0 +1,142 @@
+{
+  "repository": "https://github.com/yuttadhammo/BodhiTimer",
+  "commit": "bf90509d68746f8e0baebddc6189534ac69f81ef",
+  "files": {
+    "app/src/main/res/drawable-v24/ic_launcher_background.xml": {
+      "sha256": "3a0c32a3f87d56b6b8f6f4e7b7f319f9c9e45b1f265b90369b9a758f280d0551",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable-xxhdpi/leaf.png": {
+      "sha256": "e4e2d623bd504e8f085b1867ad2096afe9eb268577111bbab0ac2d5031cf5289",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/enso.xml": {
+      "sha256": "d7b1c97972174fa04796e85930b7123ae2b8a47dd4ec8e39743d3da377263de2",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/ic_launcher_foreground.xml": {
+      "sha256": "a6cd61d14161e6982ab4d8c57f2cf20d36988080e35d9371f8d8298aad4cfd38",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/pause.xml": {
+      "sha256": "62139789adecb05e3d3b09c5dcb512399f3e501833e30a64ae942f8132b7ca37",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/play.xml": {
+      "sha256": "e71c6897882f2f5cfbc5592cb6507b49c1df82d88248ab5632a6f9b12f965388",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/preferences.xml": {
+      "sha256": "9ad284e80e6dd885c072fb7f7cc88b5fb6902ff183ede6503ba4b13c9e1de9a7",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/set.xml": {
+      "sha256": "3caa9822a78bf89b67809ec50b922cf1eded255ae1388ee1fb5f1dcfd74227f1",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/drawable/stop.xml": {
+      "sha256": "ef8fba7e6ce71ea3a04d021bfd9965105575a3ea7302158cb411220fb8b111f2",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/font/sourcesanspro_light.ttf": {
+      "sha256": "3eb3ad852d98c139c78064804524d0d2472b3efb872dc176b217fb57ae6a6f78",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/font/sourcesanspro_regular.ttf": {
+      "sha256": "c9868de61ff2bab0b5a3a6d01c4b76f299459f08c6ae2f2c0383b4f9f6bedbf3",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell.ogg": {
+      "sha256": "359d22debf8ff197a5e82e1dad67365649bbd7c340bbbced8751d3bc33a84043",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell1.ogg": {
+      "sha256": "19c61d2c8790ce1f3ab2e905781930f8b47176ec9a7e637817e724a48aa8bfde",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell2.ogg": {
+      "sha256": "6c184c6a8c2dd4ded757f4ff3d9bf05dce1698ad00d940fee8f15aec0b1119bf",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell3.ogg": {
+      "sha256": "46550422ad74cc7ed698db0973f97514e861b574cf517715e21028d091b3e02c",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell4.ogg": {
+      "sha256": "193f27da9db4379a59a0eac10ac7a00d369bf86c67924ece66bcf2478e8dec45",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell_1.ogg": {
+      "sha256": "3abf3fd625e40dfe40f68479dc9e734835b514eeb9445f2eb696dfa697e18a31",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bell_2.ogg": {
+      "sha256": "5908946b531e9e35636e5a2d56dbb0e9d173e8fc3ca526eea5eebf4bc4b46d6e",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/birds.ogg": {
+      "sha256": "621f8335bc09a58c26ad1a89cfbfc78684184bdcfc531ad633229e6ced638aae",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bowl.ogg": {
+      "sha256": "a23ec3f0394e88f990061478483d31c5c9fd8e8851f4e7ff7d99a0447a81a639",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bowl1.ogg": {
+      "sha256": "41083fed8825244520163fba7dfd6259f3cceb72cfe75a5815024f3b7aa74b03",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bowl2.ogg": {
+      "sha256": "25c09c6dcf9555813fb9ca089019041d546e78f4c29f6a799872842584852c9b",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/bowl_low.ogg": {
+      "sha256": "41083fed8825244520163fba7dfd6259f3cceb72cfe75a5815024f3b7aa74b03",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/gong.ogg": {
+      "sha256": "3756bba663285f6c41cafbea3c8fdcc9b3cc7c265664858e35d84eae77011d39",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/gong1.ogg": {
+      "sha256": "7f82dee7fdb2052f50a47ef4485e4978856ef830f9f243d4a99843cfcf030af8",
+      "kind": "conversion input"
+    },
+    "app/src/main/res/raw/gong2.ogg": {
+      "sha256": "5485a6f56097cf029daf92006e47c4a38511098a3d79f73060f47b44194e0616",
+      "kind": "conversion input"
+    },
+    "LICENSE": {
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "kind": "license"
+    },
+    "image-sources/leaf-image-res.png": {
+      "sha256": "ad76d5f8e43d10133214b51bbd06f852d671a01c23b490e5a7f09c67b5685a7c",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf-image-res.xcf": {
+      "sha256": "9f166f8f6c04bb96dcf79017d8d6120e859520dd44381dc300b126b519ac3b03",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf-image.xcf": {
+      "sha256": "9f166f8f6c04bb96dcf79017d8d6120e859520dd44381dc300b126b519ac3b03",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf.xcf": {
+      "sha256": "d99d2be59a4e66a6e39c063c37c0c1a520a9f64fc46b59d2eb9a4f0c8a4b4c82",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf2.xcf": {
+      "sha256": "6c8274f0423e503432308ae27bc3128a8ffe5c8c92f35164905c6185edd8ba3f",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf3.png": {
+      "sha256": "7f044c84bbf46c6711a7de0eed4939c6ea520c2d40f1714fdface59207a7494b",
+      "kind": "editable artwork or artwork export"
+    },
+    "image-sources/leaf3.xcf": {
+      "sha256": "1194a959e9d0e225fdfb6a58e97176459bafccc14027c64244d8bb66aff855d1",
+      "kind": "editable artwork or artwork export"
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "repository": "https://github.com/yuttadhammo/BodhiTimer",
+  "commit": "bf90509d68746f8e0baebddc6189534ac69f81ef",
+  "vectors": {
+    "set": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/set.xml",
+          "sha256": "3caa9822a78bf89b67809ec50b922cf1eded255ae1388ee1fb5f1dcfd74227f1"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "preferences": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/preferences.xml",
+          "sha256": "9ad284e80e6dd885c072fb7f7cc88b5fb6902ff183ede6503ba4b13c9e1de9a7"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "play": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/play.xml",
+          "sha256": "e71c6897882f2f5cfbc5592cb6507b49c1df82d88248ab5632a6f9b12f965388"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "pause": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/pause.xml",
+          "sha256": "62139789adecb05e3d3b09c5dcb512399f3e501833e30a64ae942f8132b7ca37"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "stop": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/stop.xml",
+          "sha256": "ef8fba7e6ce71ea3a04d021bfd9965105575a3ea7302158cb411220fb8b111f2"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "enso": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable/enso.xml",
+          "sha256": "d7b1c97972174fa04796e85930b7123ae2b8a47dd4ec8e39743d3da377263de2"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    },
+    "launcher": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable-v24/ic_launcher_background.xml",
+          "sha256": "3a0c32a3f87d56b6b8f6f4e7b7f319f9c9e45b1f265b90369b9a758f280d0551"
+        },
+        {
+          "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+          "sha256": "a6cd61d14161e6982ab4d8c57f2cf20d36988080e35d9371f8d8298aad4cfd38"
+        }
+      ],
+      "conversion": "Unchanged pathData, colors, alpha, viewport, and group transforms; Android VectorDrawable to vector PDF."
+    }
+  },
+  "images": {
+    "AppIcon": {
+      "sources": [
+        {
+          "path": "app/src/main/res/drawable-v24/ic_launcher_background.xml",
+          "sha256": "3a0c32a3f87d56b6b8f6f4e7b7f319f9c9e45b1f265b90369b9a758f280d0551"
+        },
+        {
+          "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+          "sha256": "a6cd61d14161e6982ab4d8c57f2cf20d36988080e35d9371f8d8298aad4cfd38"
+        }
+      ],
+      "conversion": "Original adaptive launcher layers composited; central 72x72 viewport cropped from 108x108 canvas, rendered to opaque RGB 1024x1024 PNG. No rounded corners baked in."
+    },
+    "leaf": {
+      "source": "app/src/main/res/drawable-xxhdpi/leaf.png",
+      "sha256": "e4e2d623bd504e8f085b1867ad2096afe9eb268577111bbab0ac2d5031cf5289",
+      "conversion": "Unmodified original 1024x1024 RGBA PNG; render resizably in SwiftUI."
+    }
+  },
+  "fonts": {
+    "sourcesanspro_light.ttf": {
+      "source": "app/src/main/res/font/sourcesanspro_light.ttf",
+      "sha256": "3eb3ad852d98c139c78064804524d0d2472b3efb872dc176b217fb57ae6a6f78",
+      "postScriptName": "SourceSansPro-Light",
+      "copyright": "Copyright 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \u2018Source\u2019.",
+      "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an \u2018AS IS\u2019 BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "licenseURL": "http://scripts.sil.org/OFL"
+    },
+    "sourcesanspro_regular.ttf": {
+      "source": "app/src/main/res/font/sourcesanspro_regular.ttf",
+      "sha256": "c9868de61ff2bab0b5a3a6d01c4b76f299459f08c6ae2f2c0383b4f9f6bedbf3",
+      "postScriptName": "SourceSansPro-Regular",
+      "copyright": "Copyright 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name \u2018Source\u2019.",
+      "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an \u2018AS IS\u2019 BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "licenseURL": "http://scripts.sil.org/OFL"
+    }
+  },
+  "sounds": {
+    "bell": {
+      "source": "app/src/main/res/raw/bell.ogg",
+      "sha256": "359d22debf8ff197a5e82e1dad67365649bbd7c340bbbced8751d3bc33a84043",
+      "sourceDurationSeconds": 17.841633,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell.caf",
+      "notificationDurationSeconds": 17.841633,
+      "playbackFile": "bell.caf",
+      "playbackDurationSeconds": 17.841633,
+      "notificationTrimmed": false
+    },
+    "bell1": {
+      "source": "app/src/main/res/raw/bell1.ogg",
+      "sha256": "19c61d2c8790ce1f3ab2e905781930f8b47176ec9a7e637817e724a48aa8bfde",
+      "sourceDurationSeconds": 17.856145,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell1.caf",
+      "notificationDurationSeconds": 17.856145,
+      "playbackFile": "bell1.caf",
+      "playbackDurationSeconds": 17.856145,
+      "notificationTrimmed": false
+    },
+    "bell2": {
+      "source": "app/src/main/res/raw/bell2.ogg",
+      "sha256": "6c184c6a8c2dd4ded757f4ff3d9bf05dce1698ad00d940fee8f15aec0b1119bf",
+      "sourceDurationSeconds": 15.0,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell2.caf",
+      "notificationDurationSeconds": 15.0,
+      "playbackFile": "bell2.caf",
+      "playbackDurationSeconds": 15.0,
+      "notificationTrimmed": false
+    },
+    "bell3": {
+      "source": "app/src/main/res/raw/bell3.ogg",
+      "sha256": "46550422ad74cc7ed698db0973f97514e861b574cf517715e21028d091b3e02c",
+      "sourceDurationSeconds": 15.0,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell3.caf",
+      "notificationDurationSeconds": 15.0,
+      "playbackFile": "bell3.caf",
+      "playbackDurationSeconds": 15.0,
+      "notificationTrimmed": false
+    },
+    "bell4": {
+      "source": "app/src/main/res/raw/bell4.ogg",
+      "sha256": "193f27da9db4379a59a0eac10ac7a00d369bf86c67924ece66bcf2478e8dec45",
+      "sourceDurationSeconds": 15.0,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell4.caf",
+      "notificationDurationSeconds": 15.0,
+      "playbackFile": "bell4.caf",
+      "playbackDurationSeconds": 15.0,
+      "notificationTrimmed": false
+    },
+    "bell_1": {
+      "source": "app/src/main/res/raw/bell_1.ogg",
+      "sha256": "3abf3fd625e40dfe40f68479dc9e734835b514eeb9445f2eb696dfa697e18a31",
+      "sourceDurationSeconds": 5.968685,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell_1.caf",
+      "notificationDurationSeconds": 5.968685,
+      "playbackFile": "bell_1.caf",
+      "playbackDurationSeconds": 5.968685,
+      "notificationTrimmed": false
+    },
+    "bell_2": {
+      "source": "app/src/main/res/raw/bell_2.ogg",
+      "sha256": "5908946b531e9e35636e5a2d56dbb0e9d173e8fc3ca526eea5eebf4bc4b46d6e",
+      "sourceDurationSeconds": 11.887732,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bell_2.caf",
+      "notificationDurationSeconds": 11.887732,
+      "playbackFile": "bell_2.caf",
+      "playbackDurationSeconds": 11.887732,
+      "notificationTrimmed": false
+    },
+    "birds": {
+      "source": "app/src/main/res/raw/birds.ogg",
+      "sha256": "621f8335bc09a58c26ad1a89cfbfc78684184bdcfc531ad633229e6ced638aae",
+      "sourceDurationSeconds": 13.547234,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "birds.caf",
+      "notificationDurationSeconds": 13.547234,
+      "playbackFile": "birds.caf",
+      "playbackDurationSeconds": 13.547234,
+      "notificationTrimmed": false
+    },
+    "bowl": {
+      "source": "app/src/main/res/raw/bowl.ogg",
+      "sha256": "a23ec3f0394e88f990061478483d31c5c9fd8e8851f4e7ff7d99a0447a81a639",
+      "sourceDurationSeconds": 12.367302,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bowl.caf",
+      "notificationDurationSeconds": 12.367302,
+      "playbackFile": "bowl.caf",
+      "playbackDurationSeconds": 12.367302,
+      "notificationTrimmed": false
+    },
+    "bowl1": {
+      "source": "app/src/main/res/raw/bowl1.ogg",
+      "sha256": "41083fed8825244520163fba7dfd6259f3cceb72cfe75a5815024f3b7aa74b03",
+      "sourceDurationSeconds": 29.676327,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bowl1.caf",
+      "notificationDurationSeconds": 29.0,
+      "playbackFile": "bowl1_full.caf",
+      "playbackDurationSeconds": 29.676327,
+      "notificationTrimmed": true
+    },
+    "bowl2": {
+      "source": "app/src/main/res/raw/bowl2.ogg",
+      "sha256": "25c09c6dcf9555813fb9ca089019041d546e78f4c29f6a799872842584852c9b",
+      "sourceDurationSeconds": 15.0,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bowl2.caf",
+      "notificationDurationSeconds": 15.0,
+      "playbackFile": "bowl2.caf",
+      "playbackDurationSeconds": 15.0,
+      "notificationTrimmed": false
+    },
+    "bowl_low": {
+      "source": "app/src/main/res/raw/bowl_low.ogg",
+      "sha256": "41083fed8825244520163fba7dfd6259f3cceb72cfe75a5815024f3b7aa74b03",
+      "sourceDurationSeconds": 29.676327,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "bowl_low.caf",
+      "notificationDurationSeconds": 29.0,
+      "playbackFile": "bowl_low_full.caf",
+      "playbackDurationSeconds": 29.676327,
+      "notificationTrimmed": true
+    },
+    "gong": {
+      "source": "app/src/main/res/raw/gong.ogg",
+      "sha256": "3756bba663285f6c41cafbea3c8fdcc9b3cc7c265664858e35d84eae77011d39",
+      "sourceDurationSeconds": 15.011451,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "gong.caf",
+      "notificationDurationSeconds": 15.011451,
+      "playbackFile": "gong.caf",
+      "playbackDurationSeconds": 15.011451,
+      "notificationTrimmed": false
+    },
+    "gong1": {
+      "source": "app/src/main/res/raw/gong1.ogg",
+      "sha256": "7f82dee7fdb2052f50a47ef4485e4978856ef830f9f243d4a99843cfcf030af8",
+      "sourceDurationSeconds": 5.2935,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "gong1.caf",
+      "notificationDurationSeconds": 5.2935,
+      "playbackFile": "gong1.caf",
+      "playbackDurationSeconds": 5.2935,
+      "notificationTrimmed": false
+    },
+    "gong2": {
+      "source": "app/src/main/res/raw/gong2.ogg",
+      "sha256": "5485a6f56097cf029daf92006e47c4a38511098a3d79f73060f47b44194e0616",
+      "sourceDurationSeconds": 8.539365,
+      "conversion": "Vorbis decoded to signed 16-bit little-endian PCM CAF; original channel count; sample rate capped at 44100 Hz; no normalization.",
+      "notificationFile": "gong2.caf",
+      "notificationDurationSeconds": 8.539365,
+      "playbackFile": "gong2.caf",
+      "playbackDurationSeconds": 8.539365,
+      "notificationTrimmed": false
+    }
+  }
+}
